@@ -40,3 +40,20 @@ Or run the bundled example:
 ```bash
 comettextel_send_example COM3 886932000000 886912345678 "Hello"
 ```
+
+The differences between the open source and Pro versions.  
+
+| Feature | Open Source | Professional |
+| --- | --- | --- |
+| PDU / Modem       | V | V |
+| Single Send       | V | V |
+| Outbound Queue    |   | V |
+| Retry / Backoff   |   | V |
+| Logging           |   | V |
+| Background Worker |   | V |
+| Multi-Modem Pool  |   | V |
+| Health Monitor    |   | V |
+| Rate Limiting     |   | V |
+| REST API          |   | V |
+| Webhook           |   | V |
+| Dashboard         |   | V |

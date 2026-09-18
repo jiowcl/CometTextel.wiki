@@ -35,3 +35,4 @@ Or run the bundled example:
 
 ```bash
 comettextel_send_example COM3 886932000000 886912345678 "Hello"
+```

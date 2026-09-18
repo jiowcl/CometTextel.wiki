@@ -4,7 +4,7 @@ Welcome to the CometTextel wiki!
 
 The differences between the open source and Pro versions.  
 
-| Feature | Open Source | Professional |
+| Feature | Open Source | Professional (TextelPro) |
 | --- | --- | --- |
 | PDU / Modem       | V | V |
 | Single Send       | V | V |

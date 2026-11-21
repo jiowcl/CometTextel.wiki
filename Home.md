@@ -2,6 +2,8 @@
 
 Welcome to the CometTextel wiki!
 
+- [Quick Start](https://github.com/jiowcl/CometTextel/wiki/Quick-Start)  
+
 The differences between the open source and Pro versions.  
 
 | Feature | Open Source | Professional (TextelPro) |
